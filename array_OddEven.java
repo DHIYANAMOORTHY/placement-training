@@ -1,4 +1,4 @@
-package java_placement;
+package array;
 import java.util.*;
 public class array_OddEven {
 
